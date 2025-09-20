@@ -1,0 +1,73 @@
+/* Общие стили */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4; /* Фон страницы */
+}
+
+/* Header */
+.header {
+  background-color: #4cafac;
+  color: rgb(255, 255, 255);
+  padding: 20px;
+  text-align: center; /* Центрируем заголовок */
+}
+
+/* Navigation bar */
+.nav {
+  background-color: #333333;
+  overflow: hidden;
+}
+
+.nav a {
+  float: left;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease; /* Плавные переходы */
+}
+
+.nav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Main container */
+.main {
+  clear: both; /* Очищаем float после навигации */
+  margin-top: 20px; /* Добавляем отступ сверху */
+}
+
+/* Sidebar */
+.sidebar {
+  float: left;
+  width: 25%;
+  background-color: #f4f4f4;
+  padding: 20px;
+  box-sizing: border-box;
+  border-right: 2px solid #ccc;
+}
+
+/* Content */
+.content {
+  float: right;
+  width: 75%;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #fff;
+}
+
+/* Footer */ 
+.footer { 
+  position: fixed; 
+  bottom: 0; 
+  left: 0;
+  width: 100%; 
+  background-color: #333; 
+  color: white; 
+  text-align: center; 
+  padding: 10px;
+ }
